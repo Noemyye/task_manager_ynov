@@ -1,0 +1,6 @@
+Launching lib\main.dart on Windows in debug mode...
+Building Windows application...                                 
+lib/main.dart(62,71): error G297C951C: Can't find '}' to match '{'. [C:\Users\Nono\task_manager_ynov\build\windows\x64\flutter\flutter_assemble.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): error MSB8066: la build personnalisée de 'C:\Users\Nono\task_manager_ynov\build\windows\x64\CMakeFiles\c1ff15531239ba6b12ee2bc858df4dd0\flutter_windows.dll.rule;C:\Users\Nono\task_manager_ynov\build\windows\x64\CMakeFiles\124b305f04e7bc18c4986021bc10e522\flutter_assemble.rule' s'est arrêtée. Code 1. [C:\Users\Nono\task_manager_ynov\build\windows\x64\flutter\flutter_assemble.vcxproj]
+Building Windows application...                                    10,0s
+Error: Build process failed.
